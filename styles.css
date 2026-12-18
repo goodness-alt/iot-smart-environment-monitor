@@ -1,0 +1,64 @@
+:root {
+  color-scheme: light;
+  --ink: #152b35;
+  --muted: #5e737b;
+  --teal: #087e82;
+  --mint: #dff3ed;
+  --paper: #f8fbf9;
+  --line: #dce8e4;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: Arial, Helvetica, sans-serif; line-height: 1.65; }
+a { color: inherit; }
+.site-header { min-height: 76px; display: flex; align-items: center; justify-content: space-between; padding: 0 8%; border-bottom: 1px solid var(--line); background: rgba(248,251,249,.96); }
+.brand { font-size: 1.35rem; font-weight: 800; letter-spacing: -.06em; text-decoration: none; }
+.brand span, .hero h1 span { color: var(--teal); }
+nav { display: flex; gap: 28px; }
+nav a { color: var(--muted); font-size: .92rem; text-decoration: none; }
+nav a:hover { color: var(--teal); }
+.hero { display: grid; grid-template-columns: 1.25fr .75fr; gap: 7%; align-items: center; padding: 105px 10% 110px; background: radial-gradient(circle at 85% 20%, #e2f4ee 0, transparent 33%), var(--paper); }
+.eyebrow { margin: 0 0 16px; color: var(--teal); font-size: .76rem; font-weight: 800; letter-spacing: .14em; }
+h1 { max-width: 720px; margin: 0; font-size: clamp(2.7rem, 5.6vw, 5rem); line-height: 1.05; letter-spacing: -.055em; }
+.intro, .section-lead { max-width: 680px; color: var(--muted); font-size: 1.08rem; }
+.primary-link { display: inline-flex; gap: 18px; align-items: center; margin-top: 18px; padding: 13px 19px; border-radius: 7px; background: var(--teal); color: white; font-weight: 700; text-decoration: none; }
+.status-card { padding: 28px; border: 1px solid var(--line); border-radius: 16px; background: white; box-shadow: 0 22px 60px rgba(21,43,53,.08); }
+.card-top { display: flex; align-items: center; gap: 9px; color: var(--muted); font-size: .72rem; font-weight: 800; letter-spacing: .1em; }
+.live-dot { width: 8px; height: 8px; border-radius: 50%; background: #20a477; }
+.reading { padding: 25px 0 20px; }
+.reading-label { display: block; color: var(--muted); font-size: .86rem; }
+.reading strong { font-size: 4rem; line-height: 1.2; letter-spacing: -.06em; }
+.reading strong span { color: var(--teal); font-size: 2rem; }
+.reading-row { display: flex; justify-content: space-between; gap: 15px; padding: 12px 0; border-top: 1px solid var(--line); font-size: .9rem; }
+.reading-row span, .demo-note { color: var(--muted); }
+.demo-note { margin: 15px 0 0; font-size: .75rem; }
+.section { padding: 88px 10%; }
+h2 { max-width: 720px; margin: 0; font-size: clamp(2rem, 3.5vw, 3.1rem); line-height: 1.15; letter-spacing: -.04em; }
+.feature-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 42px; }
+.feature { padding: 25px; border: 1px solid var(--line); border-radius: 12px; background: white; }
+.feature-number { color: var(--teal); font-size: .8rem; font-weight: 800; }
+.feature h3, .steps h3 { margin: 12px 0 5px; }
+.feature p, .steps p { margin: 0; color: var(--muted); }
+.tinted { background: #edf6f2; }
+.steps { max-width: 760px; margin: 38px 0 0; padding: 0; list-style: none; }
+.steps li { display: flex; gap: 20px; padding: 17px 0; border-bottom: 1px solid #d5e5df; }
+.steps li > span { display: grid; flex: 0 0 36px; width: 36px; height: 36px; place-items: center; border-radius: 50%; background: var(--teal); color: white; font-weight: 800; }
+.steps h3 { margin-top: 0; }
+.component-list { max-width: 850px; margin-top: 35px; border-top: 1px solid var(--line); }
+.component-list div { display: grid; grid-template-columns: 220px 1fr; gap: 20px; padding: 17px 0; border-bottom: 1px solid var(--line); }
+.component-list span { color: var(--muted); }
+.closing { padding: 78px 10%; background: var(--ink); color: white; }
+.closing .eyebrow { color: #83d5c2; }
+.closing h2 { max-width: 800px; }
+.closing p:last-child { max-width: 650px; color: #c5d5d8; }
+footer { display: flex; justify-content: space-between; gap: 20px; padding: 23px 10%; color: var(--muted); font-size: .82rem; }
+@media (max-width: 760px) {
+  .site-header { padding: 16px 6%; align-items: flex-start; gap: 15px; }
+  nav { flex-wrap: wrap; justify-content: flex-end; gap: 10px 16px; }
+  .hero { grid-template-columns: 1fr; padding: 75px 7%; }
+  .status-card { max-width: 460px; }
+  .section { padding: 70px 7%; }
+  .feature-grid { grid-template-columns: 1fr; }
+  .component-list div { grid-template-columns: 1fr; gap: 2px; }
+  footer { flex-direction: column; padding: 22px 7%; }
+}

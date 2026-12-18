@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An Arduino Uno and DHT22 IoT project for monitoring temperature and humidity with a 30 degree Celsius alert threshold.">
+  <title>Smart Environment Monitor | IoT Sprint Project</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Smart Environment Monitor home">SEM<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#overview">Overview</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#components">Components</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">INTERNET OF THINGS · SPRINT PROJECT</p>
+        <h1>A smarter way to monitor your <span>environment.</span></h1>
+        <p class="intro">A simple IoT temperature and humidity monitoring system built with an Arduino Uno and DHT22 sensor. It checks environmental conditions and gives a clear alert when the temperature reaches the set limit.</p>
+        <a class="primary-link" href="#how-it-works">Explore the project <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="status-card" aria-label="Example system status">
+        <div class="card-top"><span class="live-dot"></span> MONITORING SYSTEM</div>
+        <div class="reading"><span class="reading-label">Temperature threshold</span><strong>30<span>°C</span></strong></div>
+        <div class="reading-row"><span>Sensor</span><b>DHT22</b></div>
+        <div class="reading-row"><span>Controller</span><b>Arduino Uno</b></div>
+        <div class="reading-row"><span>Alert indicator</span><b>LED · D13</b></div>
+        <p class="demo-note">Illustrative project settings — not live sensor readings.</p>
+      </div>
+    </section>
+
+    <section class="section" id="overview">
+      <p class="eyebrow">01 / PROJECT OVERVIEW</p>
+      <h2>What does the project do?</h2>
+      <p class="section-lead">The system measures the temperature and humidity of its surroundings. The Arduino reads data from the DHT22 sensor and can activate its LED indicator when the temperature goes above the 30°C threshold.</p>
+      <div class="feature-grid">
+        <article class="feature"><span class="feature-number">01</span><h3>Measure</h3><p>The DHT22 collects temperature and humidity readings from the environment.</p></article>
+        <article class="feature"><span class="feature-number">02</span><h3>Process</h3><p>The Arduino Uno receives and processes the sensor readings.</p></article>
+        <article class="feature"><span class="feature-number">03</span><h3>Alert</h3><p>The LED provides a visual indication when the configured temperature limit is exceeded.</p></article>
+      </div>
+    </section>
+
+    <section class="section tinted" id="how-it-works">
+      <p class="eyebrow">02 / HOW IT WORKS</p>
+      <h2>From sensing to response</h2>
+      <p class="section-lead">The project follows a straightforward monitoring process: collect environmental data, process it, and provide an alert when needed.</p>
+      <ol class="steps">
+        <li><span>1</span><div><h3>Sense the environment</h3><p>The DHT22 measures the surrounding temperature and humidity.</p></div></li>
+        <li><span>2</span><div><h3>Send readings to the controller</h3><p>The sensor sends its digital data to the Arduino Uno through digital pin 2.</p></div></li>
+        <li><span>3</span><div><h3>Check the temperature</h3><p>The Arduino compares the temperature reading with the 30°C threshold.</p></div></li>
+        <li><span>4</span><div><h3>Provide an indication</h3><p>The built-in LED on pin 13 is used as a visual alert when the threshold is exceeded.</p></div></li>
+      </ol>
+    </section>
+
+    <section class="section" id="components">
+      <p class="eyebrow">03 / PROJECT COMPONENTS</p>
+      <h2>What the system uses</h2>
+      <div class="component-list">
+        <div><b>Arduino Uno</b><span>The microcontroller that processes the readings.</span></div>
+        <div><b>DHT22 sensor</b><span>Measures temperature and relative humidity.</span></div>
+        <div><b>Built-in LED (D13)</b><span>Provides a simple visual alert.</span></div>
+        <div><b>Serial Monitor</b><span>Displays readings during testing and debugging.</span></div>
+      </div>
+    </section>
+
+    <section class="closing">
+      <p class="eyebrow">SMALL SENSORS. USEFUL INSIGHT.</p>
+      <h2>Technology can help us understand the world around us.</h2>
+      <p>This sprint project demonstrates how connected devices and sensor data can support practical environmental monitoring.</p>
+    </section>
+  </main>
+
+  <footer><span>Smart Environment Monitor</span><span>IoT Sprint Project · 2026</span></footer>
+</body>
+</html>
